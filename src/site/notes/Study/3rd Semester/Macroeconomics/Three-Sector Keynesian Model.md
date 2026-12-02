@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/three-sector-keynesian-model/","tags":["study","economics","macroeconomics","circular-flow","fiscal-policy"],"created":"2026-11-18T21:36:29.047+06:00","updated":"2026-11-18T21:46:05.839+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow","fiscal-policy"],"semester":"3rd","source":"4.three-sectot-economy.ppt"}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/three-sector-keynesian-model/","tags":["study","economics","macroeconomics","circular-flow","fiscal-policy"],"created":"2026-11-18T21:36:29.047+06:00","updated":"2026-11-18T21:46:04.000+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow","fiscal-policy"],"semester":"3rd","source":"4.three-sectot-economy.ppt"}}
 ---
 
 

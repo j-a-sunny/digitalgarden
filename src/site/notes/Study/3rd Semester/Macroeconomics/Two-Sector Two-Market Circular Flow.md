@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/two-sector-two-market-circular-flow/","tags":["study","economics","macroeconomics","circular-flow"],"created":"2026-11-18T21:30:58.240+06:00","updated":"2026-11-18T21:45:44.169+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow"],"semester":"3rd","source":"3.two-sector-economy.ppt"}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/two-sector-two-market-circular-flow/","tags":["study","economics","macroeconomics","circular-flow"],"created":"2026-11-18T21:30:58.240+06:00","updated":"2026-11-18T21:45:44.000+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow"],"semester":"3rd","source":"3.two-sector-economy.ppt"}}
 ---
 
 

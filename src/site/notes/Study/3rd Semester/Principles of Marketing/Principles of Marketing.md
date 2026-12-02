@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/principles-of-marketing/principles-of-marketing/","title":"Principles of Marketing (index)","tags":["study","marketing","index"],"created":"2026-11-18T17:37:52.436+06:00","updated":"2026-11-18T19:20:13.654+06:00","dg-note-properties":{"title":"Principles of Marketing (index)","subject":"Marketing","semester":"3rd Semester","tags":["study","marketing","index"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/principles-of-marketing/principles-of-marketing/","title":"Principles of Marketing (index)","tags":["study","marketing","index"],"created":"2026-11-18T17:37:52.436+06:00","updated":"2026-11-18T19:20:12.000+06:00","dg-note-properties":{"title":"Principles of Marketing (index)","subject":"Marketing","semester":"3rd Semester","tags":["study","marketing","index"]}}
 ---
 
 

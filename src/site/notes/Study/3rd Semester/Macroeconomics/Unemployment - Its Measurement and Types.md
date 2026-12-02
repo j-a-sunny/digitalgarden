@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/unemployment-its-measurement-and-types/","tags":["study","economics","macroeconomics","unemployment","labour-market"],"created":"2026-11-18T21:38:06.797+06:00","updated":"2026-11-18T21:46:54.763+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","unemployment","labour-market"],"semester":"3rd","source":"unemployment-its-measurement-and-types.pdf"}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/unemployment-its-measurement-and-types/","tags":["study","economics","macroeconomics","unemployment","labour-market"],"created":"2026-11-18T21:38:06.797+06:00","updated":"2026-11-18T21:46:54.000+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","unemployment","labour-market"],"semester":"3rd","source":"unemployment-its-measurement-and-types.pdf"}}
 ---
 
 

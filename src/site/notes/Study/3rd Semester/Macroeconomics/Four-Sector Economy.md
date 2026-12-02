@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/four-sector-economy/","tags":["study","economics","macroeconomics","circular-flow","foreign-trade"],"created":"2026-11-18T21:37:15.661+06:00","updated":"2026-11-18T21:46:23.890+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow","foreign-trade"],"semester":"3rd","source":"5.four-sector-economy-2.ppt"}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/macroeconomics/four-sector-economy/","tags":["study","economics","macroeconomics","circular-flow","foreign-trade"],"created":"2026-11-18T21:37:15.661+06:00","updated":"2026-11-18T21:46:22.000+06:00","dg-note-properties":{"tags":["study","economics","macroeconomics","circular-flow","foreign-trade"],"semester":"3rd","source":"5.four-sector-economy-2.ppt"}}
 ---
 
 

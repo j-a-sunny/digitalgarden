@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/principles-of-marketing/chapter-2-company-and-marketing-strategy/","title":"Chapter 2 - Company and Marketing Strategy","tags":["study","marketing","chapter-2","strategy"],"created":"2026-11-03T13:29:41.874+06:00","updated":"2026-11-19T00:54:16.783+06:00","dg-note-properties":{"title":"Chapter 2 - Company and Marketing Strategy","subject":"Marketing","semester":"3rd Semester","source":"Chapter 2 Company and Marketing Strategy.pdf","tags":["study","marketing","chapter-2","strategy"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/principles-of-marketing/chapter-2-company-and-marketing-strategy/","title":"Chapter 2 - Company and Marketing Strategy","tags":["study","marketing","chapter-2","strategy"],"created":"2026-11-23T12:18:49.948+06:00","updated":"2026-11-23T08:15:28.000+06:00","dg-note-properties":{"title":"Chapter 2 - Company and Marketing Strategy","subject":"Marketing","semester":"3rd Semester","source":"Chapter 2 Company and Marketing Strategy.pdf","tags":["study","marketing","chapter-2","strategy"]}}
 ---
 
 
@@ -39,27 +39,27 @@ flowchart LR
 
 ## Key terms cheat sheet
 
-| Term                   | Meaning in one line                                                                                                                               |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Plan                   | Defining course of action.                                                                                                                        |
-| Strategic planning     | The process of developing and maintaining a **strategic fit** between the company's goals and capabilities and its changing market opportunities. |
-| Mission statement      | The organization's purpose: what it wants to accomplish in the larger environment                                                                 |
-| Business portfolio     | The collection of businesses and products that make up the company                                                                                |
-| SBU                    | A unit with its own mission and objectives, planned separately (division, product line, or single brand)                                          |
-| Market penetration     | More sales to **current segments**, **same product**                                                                                              |
-| Market development     | **New segments** for **current products**                                                                                                         |
-| Product development    | **New or modified products** for **existing segments**                                                                                            |
-| Diversification        | Starting or buying businesses **outside current products and markets**                                                                            |
-| Downsizing             | Cutting unprofitable products or units that no longer fit the strategy                                                                            |
-| Value chain            | Departments that carry out value-creating activities to design, produce, market, deliver and support products                                     |
-| Value delivery network | Company + suppliers + distributors + customers partnering to improve the whole system                                                             |
-| Market segmentation    | Dividing a market into distinct groups of buyers                                                                                                  |
-| Target marketing       | Evaluating segments and choosing which to enter                                                                                                   |
-| Market positioning     | Occupying a clear, distinctive, desirable place in consumers' minds relative to competitors                                                       |
-| Marketing mix          | The controllable tools (4Ps) blended to get the response wanted in the target market                                                              |
-| Implementing           | Turning marketing plans into marketing actions                                                                                                    |
-| Controlling            | Measuring and evaluating results and taking corrective action                                                                                     |
-| Marketing ROI          | Net return from a marketing investment ÷ cost of that investment                                                                                  |
+| Term                          | Meaning in one line                                                                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Plan                          | Defining course of action.                                                                                                                        |
+| Strategic planning            | The process of developing and maintaining a **strategic fit** between the company's goals and capabilities and its changing market opportunities. |
+| Mission statement             | The organization's purpose: what it wants to accomplish in the larger environment                                                                 |
+| Business portfolio            | The collection of businesses and products that make up the company                                                                                |
+| SBU (Strategic Business Unit) | A unit with its own mission and objectives, planned separately (division, product line, or single brand)                                          |
+| Market penetration            | More sales to **current segments**, **same product**                                                                                              |
+| Market development            | **New segments** for **current products**                                                                                                         |
+| Product development           | **New or modified products** for **existing segments**                                                                                            |
+| Diversification               | Starting or buying businesses **outside current products and markets**                                                                            |
+| Downsizing                    | Cutting unprofitable products or units that no longer fit the strategy                                                                            |
+| Value chain                   | Departments that carry out value-creating activities to design, produce, market, deliver and support products                                     |
+| Value delivery network        | Company + suppliers + distributors + customers partnering to improve the whole system                                                             |
+| Market segmentation           | Dividing a market into distinct groups of buyers                                                                                                  |
+| Target marketing              | Evaluating segments and choosing which to enter                                                                                                   |
+| Market positioning            | Occupying a clear, distinctive, desirable place in consumers' minds relative to competitors                                                       |
+| Marketing mix                 | The controllable tools (4Ps) blended to get the response wanted in the target market                                                              |
+| Implementing                  | Turning marketing plans into marketing actions                                                                                                    |
+| Controlling                   | Measuring and evaluating results and taking corrective action                                                                                     |
+| Marketing ROI                 | Net return from a marketing investment ÷ cost of that investment                                                                                  |
 
 ---
 

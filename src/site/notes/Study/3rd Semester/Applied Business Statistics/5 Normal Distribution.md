@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/5-normal-distribution/","title":"Normal Distribution","tags":["study","applied-business-statistics","probability","normal-distribution"],"created":"2026-11-07T18:00:01.575+06:00","updated":"2026-11-18T21:52:39.804+06:00","dg-note-properties":{"title":"Normal Distribution","course":"Applied Business Statistics","semester":3,"source":"[[5 Normal Distribution.pdf]]","tags":["study","applied-business-statistics","probability","normal-distribution"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/5-normal-distribution/","title":"Normal Distribution","tags":["study","applied-business-statistics","probability","normal-distribution"],"created":"2026-11-07T18:00:01.575+06:00","updated":"2026-12-02T21:47:05.011+06:00","dg-note-properties":{"title":"Normal Distribution","course":"Applied Business Statistics","semester":3,"source":"[[5 Normal Distribution.pdf]]","tags":["study","applied-business-statistics","probability","normal-distribution"]}}
 ---
 
 
 > [!info] How to read this note
 > Plain text is from the slides, reworded for studying. Callouts titled **Added** are not on the slides. Callouts titled **Slide error** mark mistakes I found in the slides.
-> Previous: [[Study/3rd Semester/Applied Business Statistics/4 Poisson Distribution\|4 Poisson Distribution]] | Next: [[Study/3rd Semester/Applied Business Statistics/1739799506338_Test of hypothesis\|1739799506338_Test of hypothesis]] (see also [[Study/3rd Semester/Applied Business Statistics/6. Analysis of Variance BBA\|6. Analysis of Variance BBA]])
+> Previous: [[Study/3rd Semester/Applied Business Statistics/4 Poisson Distribution\|4 Poisson Distribution]] | Next: [[Study/3rd Semester/Applied Business Statistics/Test of hypothesis\|Test of hypothesis]] (see also [[Study/3rd Semester/Applied Business Statistics/6. Analysis of Variance BBA\|6. Analysis of Variance BBA]])
 
 > [!summary] Summary
 > The normal distribution is the symmetric bell curve described by its mean $\mu$ and standard deviation $\sigma$. Any normal variable can be **standardised** with $z=\dfrac{x-\mu}{\sigma}$ to the standard normal ($\mu=0$, $\sigma=1$), whose areas are read from a table. About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
