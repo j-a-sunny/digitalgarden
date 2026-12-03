@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/question-bank/mid/2025-january-june/","title":"Mid Term 2025 (January-June)","tags":["study","applied-business-statistics","question-bank","mid-term"],"created":"2026-12-02T22:51:53.026+06:00","updated":"2026-12-02T22:51:53.026+06:00","dg-note-properties":{"title":"Mid Term 2025 (January-June)","course":"Applied Business Statistics","semester":3,"tags":["study","applied-business-statistics","question-bank","mid-term"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/question-bank/mid/2025-january-june/","title":"Mid Term 2025 (January-June)","tags":["study","applied-business-statistics","question-bank","mid-term"],"created":"2026-12-02T22:51:53.026+06:00","updated":"2026-12-02T22:51:52.000+06:00","dg-note-properties":{"title":"Mid Term 2025 (January-June)","course":"Applied Business Statistics","semester":3,"tags":["study","applied-business-statistics","question-bank","mid-term"]}}
 ---
 
 

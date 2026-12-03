@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/test-of-hypothesis/","title":"Test of Hypothesis","tags":["study","applied-business-statistics","hypothesis-testing","t-test","chi-square","f-test"],"created":"2026-11-07T17:57:49.505+06:00","updated":"2026-12-02T21:47:40.467+06:00","dg-note-properties":{"title":"Test of Hypothesis","course":"Applied Business Statistics","semester":3,"source":"[[Test of hypothesis.pdf]]","tags":["study","applied-business-statistics","hypothesis-testing","t-test","chi-square","f-test"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/applied-business-statistics/test-of-hypothesis/","title":"Test of Hypothesis","tags":["study","applied-business-statistics","hypothesis-testing","t-test","chi-square","f-test"],"created":"2026-12-03T11:05:46.414+06:00","updated":"2026-12-03T11:05:46.415+06:00","dg-note-properties":{"title":"Test of Hypothesis","course":"Applied Business Statistics","semester":3,"source":"[[Test of hypothesis.pptx]]","tags":["study","applied-business-statistics","hypothesis-testing","t-test","chi-square","f-test"]}}
 ---
 
 
@@ -27,7 +27,7 @@
 | Parameter | Unknown population characteristic ($\mu$, $\sigma^2$) |
 | Statistic | Value computed from the sample ($\bar x$, $s^2$) |
 | Degrees of freedom (d.f.) | Number of independent observations |
-| Standard error (SE) | Standard deviation of a statistic's sampling distribution, e.g. $SE(\bar x)=\sigma/\sqrt n$ |
+| Standard error (SE) | Standard deviation of a statistic's sampling distribution, e.g. $SE(\bar x)=\sigma/\sqrt n$. The slides also give $SE(s^2)$, printed as $\sigma^2\sqrt2/n$ (read it as $\sigma^2\sqrt{2/n}$, a large-sample approximation) |
 | Critical (rejection) region | Values of the test statistic that lead to rejecting $H_0$; separated from the acceptance region by the critical value |
 | One-tailed test | $H_1$ points one way ($\theta>\theta_0$ or $\theta<\theta_0$) |
 | Two-tailed test | $H_1$: $\theta\ne\theta_0$ |
@@ -37,6 +37,8 @@
 2. Set up $H_0$ and $H_1$ in terms of the parameter.
 3. Choose a suitable test statistic.
 4. Split the possible values of the statistic into a rejection region and an acceptance region. Reject $H_0$ if the statistic falls in the rejection region.
+
+Tests named on the slides: $t$ test, normal (d) test, $z$ test, $F$ test and $\chi^2$ test.
 
 > [!tip] Added: test picker
 > | Question | Test |
@@ -56,11 +58,11 @@
 
 Uses of $t$: tests on means, correlation coefficients and regression coefficients. The slides list five kinds: single mean (Student's $t$), difference of two means (equal variances, unequal variances, paired), correlation coefficient, regression coefficient, rank correlation.
 
-### 1. One-sample $t$ (small sample, $\sigma$ unknown)
+### 1. One-sample $t$ (small sample $n<30$, $\sigma$ unknown)
 $H_0:\mu=\mu_0$, $H_1:\mu\ne\mu_0$.
 $$t=\frac{\bar x-\mu_0}{s/\sqrt n},\quad (n-1)\text{ d.f.},\qquad s=\sqrt{\tfrac{1}{n-1}\left\{\sum x_i^2-\tfrac{(\sum x_i)^2}{n}\right\}}$$
 
-### 2. Two-sample $t$ (independent samples, equal unknown variances)
+### 2. Two-sample $t$ (independent samples, $n_1,n_2<30$, equal unknown variances)
 $H_0:\mu_1=\mu_2$.
 $$t=\frac{\bar x_1-\bar x_2}{s\sqrt{\tfrac1{n_1}+\tfrac1{n_2}}},\quad (n_1+n_2-2)\text{ d.f.},\qquad s=\sqrt{\frac{(n_1-1)s_1^2+(n_2-1)s_2^2}{n_1+n_2-2}}$$
 
@@ -76,21 +78,22 @@ $H_0:\rho=0$.
 $$t=\frac{r\sqrt{n-2}}{\sqrt{1-r^2}},\quad (n-2)\text{ d.f.}$$
 
 > [!note] Slide naming
-> The slides call the pooled two-sample test "Fisher's $t$". Many textbooks call it the pooled (Student's) two-sample $t$ test.
+> The slides call the pooled two-sample test "Fisher's $t$". Many textbooks call it the pooled (Student's) two-sample $t$ test. The slides list both the equal-variance and the unequal-variance case under "Fisher's $t$" but give a formula only for the equal-variance case.
 
 ## $F$ test for two variances
 $H_0:\sigma_1^2=\sigma_2^2$. Put the **larger** sample variance on top:
 $$F=\frac{s_1^2}{s_2^2}\ (s_1^2>s_2^2),\qquad (n_1-1,\ n_2-1)\text{ d.f.}$$
 
 ## $\chi^2$ tests
-Formula: $\chi^2=\sum\dfrac{(O-E)^2}{E}$. A value of 0 means observed = expected. The bigger it is, the bigger the gap between theory and data. It makes no assumption about the population distribution.
+Formula: $\chi^2=\sum\dfrac{(O-E)^2}{E}$. A value of 0 means observed = expected. The bigger it is, the bigger the gap between theory and data. It is a nonparametric test (see [[Study/3rd Semester/Applied Business Statistics/7. Nonparametric Methods 06052021\|7. Nonparametric Methods 06052021]]) and makes no assumption about the population distribution.
 
 **Conditions:** observations independent; random sample; data in original counts (not percentages or ratios); no cell with fewer than 5 observations.
 
 ### Test of independence (contingency table)
 $H_0$: no association between the attributes. $H_1$: there is association.
-- Expected count: $E_{ij}=\dfrac{R_i\times C_j}{N}$.
+- Expected count: $E_{ij}=\dfrac{R_i\times C_j}{N}$. This comes from independence: if the two criteria are independent, the joint probability equals the product of the two marginal probabilities.
 - d.f. $=(r-1)(c-1)$.
+- A **contingency table** classifies individuals by two attributes in a 2-way table (qualitative variables). A correlation table has the same layout but with quantitative variables. In both, the cells hold frequencies.
 
 ### Goodness of fit
 $H_0$: the sample comes from the stated theoretical distribution (binomial, Poisson, normal, ...). $H_1$: it does not.
@@ -110,6 +113,9 @@ The slides derive this by writing each $\frac{(O-E)^2}{E}$ term with $E(a)=\frac
 If $ad>bc$: subtract $\tfrac12$ from $a$ and $d$, add $\tfrac12$ to $b$ and $c$ (reverse if $ad<bc$). The statistic becomes
 $$\chi^2=\frac{N\left(\lvert ad-bc\rvert-\tfrac N2\right)^2}{(a+b)(a+c)(b+d)(c+d)}$$
 
+> [!warning] Slide error
+> The slide prints this as $N\{ad-bc-N/2\}^2$ with no absolute value. If $ad<bc$ that gives the wrong sign inside the bracket, so use $\lvert ad-bc\rvert$.
+
 ## Worked problems
 
 ### $t$ tests
@@ -126,11 +132,11 @@ $$\chi^2=\frac{N\left(\lvert ad-bc\rvert-\tfrac N2\right)^2}{(a+b)(a+c)(b+d)(c+d
 | 8 | $n=10$, $r=0.93$; linearly related? | $t=\dfrac{0.93\sqrt8}{\sqrt{1-0.93^2}}=7.16$, 8 d.f. | 2.306 | Reject $H_0$: linearly related |
 
 > [!warning] Slide errors in the $t$ problems
-> - **Problem 3:** the table shows $\sum x_i^2=40622$, but the squares add to **45633** (so $\sum x^2-(\sum x)^2/n=70.5$, $s=2.80$). The slide also compares with 1.833, which is the **one-tailed** 5% value for 9 d.f. The test is two-tailed, so use 2.262. The decision (reject) is the same.
+> - **Problem 3:** the table shows $\sum x_i^2=40622$, but the squares add to **45633** (so $\sum x^2-(\sum x)^2/n=70.5$, $s=2.80$). The working line also uses $(604)^2/9$ where it should be $(675)^2/10$. The slide also compares with 1.833, which is the **one-tailed** 5% value for 9 d.f. The test is two-tailed, so use 2.262. The decision (reject) is the same.
 > - **Problem 4:** the slide uses 2.806 as "$t_{0.05}$ for 20 d.f." and accepts $H_0$. The two-tailed 5% value for 20 d.f. is **2.086** (2.845 is the 1% value). The exact $t$ is $2.80$ (the slide gets 2.79 by rounding $\sqrt{1/10+1/12}$ to 0.43). Since $2.80>2.086$ the conclusion at 5% is to **reject $H_0$**, the opposite of the slide. At the 1% level (2.845) you would not reject. Check with your teacher which level and table value they want.
 > - **Problem 5:** the slide says "10 d.f." in one place and "18 d.f." in another. It is $5+7-2=10$ d.f., and 1.812 is a one-tailed value. Two-tailed 5% is 2.228. Same decision.
 > - **Problem 6:** $t=1.5\sqrt8/6.8=0.62$ (slide rounds to 0.63).
-> - **Problem 7:** the slide says "5 d.f." The correct d.f. is $n-1=9$ and the table value 2.262 it quotes is for 9 d.f.
+> - **Problem 7:** the slide says "5 d.f." The correct d.f. is $n-1=9$ and the table value 2.262 it quotes is for 9 d.f. It also prints $s_d=4.29$ once and $4.269$ in the $t$ line; the correct value is $\sqrt{(174-10^2/10)/9}=4.27$.
 
 ### $F$ test (variances of two samples)
 Sample I (n=10): 20, 16, 26, 27, 23, 22, 18, 24, 25, 19. Sample II (n=12): 27, 33, 42, 35, 32, 34, 38, 28, 41, 43, 30, 37.
