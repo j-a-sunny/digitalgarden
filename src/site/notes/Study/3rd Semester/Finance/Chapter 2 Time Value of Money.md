@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/study/3rd-semester/finance/chapter-2-time-value-of-money/","title":"Chapter 2 - Time Value of Money","tags":["study","managerial-finance","time-value-of-money","annuity","amortization"],"created":"2026-11-16T18:33:20.390+06:00","updated":"2026-12-05T14:37:24.957+06:00","dg-note-properties":{"title":"Chapter 2 - Time Value of Money","subject":"Managerial Finance","semester":"3rd Semester","source":"BBA chapter-2 Time Value of Money.pptx","tags":["study","managerial-finance","time-value-of-money","annuity","amortization"]}}
+{"dg-publish":true,"permalink":"/study/3rd-semester/finance/chapter-2-time-value-of-money/","title":"Chapter 2 - Time Value of Money","tags":["study","managerial-finance","time-value-of-money","annuity","amortization"],"created":"2026-12-05T22:48:27.259+06:00","updated":"2026-12-05T22:48:27.261+06:00","dg-note-properties":{"title":"Chapter 2 - Time Value of Money","subject":"Managerial Finance","semester":"3rd Semester","source":"Study/3rd Semester/Finance/24-25 Session sheets/Unconverted/Chapter 2 Time Value of Money.pptx","tags":["study","managerial-finance","time-value-of-money","annuity","amortization"]}}
 ---
 
 
 # Chapter 2: Time Value of Money
 
 > [!info] About this note
-> Rewritten from the 59-slide deck (Md. Hasan Uddin, Assistant Professor, PSTU) for studying. It follows the deck's order and covers **every slide** (see the [[Study/3rd Semester/Finance/Chapter 2 Time Value of Money#Slide coverage map\|#Slide coverage map]] at the end). Amounts are in **taka (Tk)** unless a slide used **$**. I re-calculated every worked example and exercise; the slide errors I found are in [[Study/3rd Semester/Finance/Chapter 2 Time Value of Money#Slide errors found\|#Slide errors found]]. Callouts titled **Added**, **Memory aid**, **Check** and **Self-test** are mine unless they say "from the slides". The slide deck is in `24-25 Session sheets/`. The factor tables are typed out in section 5 instead of copied as pictures.
+> Verified against the **24-25 session** 59-slide deck (Md. Hasan Uddin, Assistant Professor, PSTU). It follows the deck's order and covers **every slide** (see the [[Study/3rd Semester/Finance/Chapter 2 Time Value of Money#Slide coverage map\|#Slide coverage map]] at the end). Amounts are in **taka (Tk)** unless a slide used **$**. I re-calculated every worked example and exercise; the slide errors I found are in [[Study/3rd Semester/Finance/Chapter 2 Time Value of Money#Slide errors found\|#Slide errors found]]. Callouts titled **Added**, **Memory aid**, **Check** and **Self-test** are mine unless they say "from the slides". The slide deck is in `24-25 Session sheets/Unconverted/`. The factor tables are typed out in section 5 instead of copied as pictures.
 
 ## Objective and learning objectives (slides 1 and 2)
 
